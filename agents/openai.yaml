@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文论文 AIGC 语言精修"
+  short_description: "按知网报告逐段润色，保留数据、公式、结论和 Word 原有格式"
+  default_prompt: "请用 $cnki-paper-review-zh 只润色论文正文，保留数据、引文、公式和结论，另存无新增标记的 Word 副本。"
